@@ -1,0 +1,144 @@
+/*
+ * From Uiverse.io by Praashoo7 - https://uiverse.io/Praashoo7/quick-fish-43
+ * MIT License, Copyright (c) Praashoo7 (Prashant)
+ */
+
+.em-social-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  width: fit-content;
+}
+
+.em-social-up,
+.em-social-down {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+}
+
+.em-social-card1,
+.em-social-card2,
+.em-social-card3,
+.em-social-card4 {
+  width: 90px;
+  height: 90px;
+  outline: none;
+  border: none;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: rgba(50, 50, 93, 0.2) 0px 2px 5px -1px, rgba(0, 0, 0, 0.25) 0px 1px 3px -1px;
+  transition: 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.em-social-card1 {
+  border-radius: 90px 5px 5px 5px;
+}
+
+.em-social-instagram {
+  margin-top: 1.1em;
+  margin-left: 0.9em;
+  fill: #cc39a4;
+}
+
+.em-social-card2 {
+  border-radius: 5px 90px 5px 5px;
+}
+
+.em-social-twitter {
+  margin-top: 1.1em;
+  margin-left: -0.7em;
+  fill: #03a9f4;
+}
+
+.em-social-card3 {
+  border-radius: 5px 5px 5px 90px;
+}
+
+.em-social-github {
+  margin-top: -0.5em;
+  margin-left: 0.9em;
+  fill: #1f2328;
+}
+
+.em-social-card4 {
+  border-radius: 5px 5px 90px 5px;
+}
+
+.em-social-discord {
+  margin-top: -0.6em;
+  margin-left: -0.9em;
+  fill: #6a7df5;
+}
+
+.em-social-card1:hover,
+.em-social-card1:focus-visible {
+  cursor: pointer;
+  transform: scale(1.06);
+  background-color: #cc39a4;
+}
+.em-social-card1:hover .em-social-instagram,
+.em-social-card1:focus-visible .em-social-instagram {
+  fill: white;
+}
+
+.em-social-card2:hover,
+.em-social-card2:focus-visible {
+  cursor: pointer;
+  transform: scale(1.06);
+  background-color: #03a9f4;
+}
+.em-social-card2:hover .em-social-twitter,
+.em-social-card2:focus-visible .em-social-twitter {
+  fill: white;
+}
+
+.em-social-card3:hover,
+.em-social-card3:focus-visible {
+  cursor: pointer;
+  transform: scale(1.06);
+  background-color: #1f2328;
+}
+.em-social-card3:hover .em-social-github,
+.em-social-card3:focus-visible .em-social-github {
+  fill: white;
+}
+
+.em-social-card4:hover,
+.em-social-card4:focus-visible {
+  cursor: pointer;
+  transform: scale(1.06);
+  background-color: #6a7df5;
+}
+.em-social-card4:hover .em-social-discord,
+.em-social-card4:focus-visible .em-social-discord {
+  fill: white;
+}
+
+.em-social-main--compact .em-social-card1,
+.em-social-main--compact .em-social-card2,
+.em-social-main--compact .em-social-card3,
+.em-social-main--compact .em-social-card4 {
+  width: 68px;
+  height: 68px;
+}
+
+.em-social-main--compact .em-social-instagram {
+  margin-top: 0.6em;
+  margin-left: 0.5em;
+}
+.em-social-main--compact .em-social-twitter {
+  margin-top: 0.6em;
+  margin-left: -0.4em;
+}
+.em-social-main--compact .em-social-github {
+  margin-top: -0.3em;
+  margin-left: 0.5em;
+}
+.em-social-main--compact .em-social-discord {
+  margin-top: -0.3em;
+  margin-left: -0.5em;
+}

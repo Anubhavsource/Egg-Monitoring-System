@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:16
+    profiles: [postgres]
+    environment:
+      POSTGRES_DB: egg_monitor
+      POSTGRES_USER: egg_monitor
+      POSTGRES_PASSWORD: egg_monitor_local
+    ports: ["5432:5432"]
+    volumes: ["egg-postgres:/var/lib/postgresql/data"]
+volumes:
+  egg-postgres:
